@@ -1,0 +1,8 @@
+# Flutter/Dart build files
+
+build/
+ios/Pods/
+android/
+ios/
+# macOS
+macos/
